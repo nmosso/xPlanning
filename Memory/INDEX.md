@@ -49,6 +49,7 @@ Para crear una nueva nota, utilice la plantilla: [`TEMPLATE_NOTA_MEMORIA.md`](fi
 | **xWorker** | Infraestructura | Automatización Proxmox/Ubuntu y MCP Tenants | [Orquestacion_Proxmox_Ubuntu_Tenants.md](file:///d:/Projects/DEV/xIPTV/Planning-X/Memory/xWorker/Infraestructura/Orquestacion_Proxmox_Ubuntu_Tenants.md) | Activo |
 | **xRoster** | Core / Agentes IA & Web | War Room WhatsApp (`Jarvis`, `Sentinel`, `Tank`, `Shikamaru`), `xrosterdb` & `cpanel-roster` (`RFC-2026-003` / `REQ-2026-012` / `REQ-2026-013`) | [Arquitectura_Fase1.md](file:///d:/Projects/DEV/xIPTV/Planning-X/Memory/xRoster/Core/Arquitectura_Fase1.md) | Fase 1 + Web Implementados |
 | **xRoster v2** | Core v2 / Organización | 8 Funcionarios Digitales (incl. `Cerverus` CISO & `Skipper` + Semaphore), `ROLE.md`/`SKILL.md`, `work_orders`, `Risk Gate`, `56/24/20` y `cpanel-roster` v2 (`RFC-2026-004` / `REQ-2026-014..017`) | [Organizacion_v2.md](file:///d:/Projects/DEV/xIPTV/Planning-X/Memory/xRoster/Core/Organizacion_v2.md) | 4 Olas Implementadas (553/553 pass) |
+| **xManager + xBackend + xRoster** | Piloto Ops Canales (`REQ-2026-021`) | Diagnóstico L0 de fuentes caídas (`/v3/ops/channels/diagnose`), webhook soporte (`/internal/support-ticket`) y reinicio seguro L1 (`CONFIRMAR RK-` + cooldown 15m + post-check 20s) | [REQ-2026-021](file:///d:/Projects/DEV/xIPTV/Planning-X/Cross_System/02_Aprobados/REQ-2026-021_PILOTO_DIAGNOSTICO_Y_REINICIO_CANALES_XMANAGER_XROSTER.md) | Implementado en código (pendiente despliegue piloto) |
 
 ---
 
