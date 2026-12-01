@@ -47,7 +47,8 @@ Para crear una nueva nota, utilice la plantilla: [`TEMPLATE_NOTA_MEMORIA.md`](fi
 | **xFast & xManager** | Playout / Streamer | Control & Analítica Canal Local (`REQ-2026-010`) | [Canal_Local_Control_Analitica.md](file:///d:/Projects/DEV/xIPTV/Planning-X/Memory/xFast/Playout/Canal_Local_Control_Analitica.md) | Activo |
 | **xVodagent** | Ingesta y Sync | Transferencia Multimedia y Hashing | [Sync_Media_Agent.md](file:///d:/Projects/DEV/xIPTV/Planning-X/Memory/xVodagent/Ingesta/Sync_Media_Agent.md) | Activo |
 | **xWorker** | Infraestructura | Automatización Proxmox/Ubuntu y MCP Tenants | [Orquestacion_Proxmox_Ubuntu_Tenants.md](file:///d:/Projects/DEV/xIPTV/Planning-X/Memory/xWorker/Infraestructura/Orquestacion_Proxmox_Ubuntu_Tenants.md) | Activo |
-| **xRoster** | Core / Agentes IA | War Room WhatsApp (`Jarvis`, `Sentinel`, `Tank`, `Shikamaru`) & `xrosterdb` (`RFC-2026-003` / `REQ-2026-012`) | [Arquitectura_Fase1.md](file:///d:/Projects/DEV/xIPTV/Planning-X/Memory/xRoster/Core/Arquitectura_Fase1.md) | Fase 1 Implementada |
+| **xRoster** | Core / Agentes IA & Web | War Room WhatsApp (`Jarvis`, `Sentinel`, `Tank`, `Shikamaru`), `xrosterdb` & `cpanel-roster` (`RFC-2026-003` / `REQ-2026-012` / `REQ-2026-013`) | [Arquitectura_Fase1.md](file:///d:/Projects/DEV/xIPTV/Planning-X/Memory/xRoster/Core/Arquitectura_Fase1.md) | Fase 1 + Web Implementados |
+| **xRoster v2** | Core v2 / Organización | 8 Funcionarios Digitales (incl. `Cerverus` CISO & `Skipper` + Semaphore), `ROLE.md`/`SKILL.md`, `work_orders`, `Risk Gate`, `56/24/20` y `cpanel-roster` v2 (`RFC-2026-004` / `REQ-2026-014..017`) | [Organizacion_v2.md](file:///d:/Projects/DEV/xIPTV/Planning-X/Memory/xRoster/Core/Organizacion_v2.md) | 4 Olas Implementadas (553/553 pass) |
 
 ---
 

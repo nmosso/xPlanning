@@ -15,7 +15,7 @@
 | **Nombre / Ubicación** | `Lujan de Cuyo` / `Lujan de Cuyo` |
 | **Dominio** | `c111.xisrv.xyz` |
 | **Estado / Rol** | `enabled` / `distributor` |
-| **Última Actualización** | `2026-11-24` |
+| **Última Actualización** | `2026-11-25` |
 
 - **Nodos VPN Estándar (`100.64.111.X`):**
   - Proxmox VE: `100.64.111.2:22` | xManager: `100.64.111.8:22` | Multicast: `100.64.111.2:8522` | Streamer: `100.64.111.2:8222`
@@ -71,8 +71,9 @@
 | Fecha | Categoría | Descripción del Problema | Causa Raíz / Workaround | Estado |
 | :--- | :--- | :--- | :--- | :--- |
 | `2026-11-24` | `Monitoreo` | Sin heartbeat en Multicast (`100.64.111.2:8522`) | Faltaba entrada en `crontab` y `/etc/environment` tenía `CLIENTID=109`. Corregido a `111`, programado cron y verificado con HTTP 200 + disparo cron. | `RESUELTO` |
-| `2026-11-24` | `Monitoreo` | Sin heartbeat en Proxmox (`100.64.111.2:22`) | Bloqueado por autenticación SSH (`root` rechazó la contraseña estándar de `c109`). Pendiente de contraseña `root` específica del host para diagnosticar e instalar `heartbeat.sh`. | `ABIERTO` |
+| `2026-11-24` | `Monitoreo` | Sin heartbeat en Proxmox (`100.64.111.2:22`) | `/etc/environment` vacío, sin `/root/heartbeat.sh` y sin crontab de `root` (`c111`). Instalado `heartbeat.sh`, configurado `CLIENTID=111` / `CLIENT=client111`, programado crontab y verificado POST HTTP `200` vía Tailscale. | `RESUELTO` |
 
 ### 6.2. Historial de Intervenciones (Bitácora)
 
-- `2026-11-24` | `[Grupal]` | **Acción:** Diagnóstico y remediación de heartbeat en Multicast (`100.64.111.2:8522`) y Proxmox (`100.64.111.2:22`). | **Resultado:** Parcial — Multicast OK (`CLIENTID=111`, cron activo, POST HTTP `200`, disparo cron verificado); Proxmox FAIL por autenticación SSH (`root`).
+- `2026-11-24` | `[Grupal]` | **Acción:** Diagnóstico y remediación de heartbeat en Multicast (`100.64.111.2:8522`) y Proxmox (`100.64.111.2:22`). | **Resultado:** OK — Multicast corregido (`CLIENTID=109` -> `111`, cron activo, POST HTTPS `200`, disparo cron verificado) y Proxmox `c111` instalado (`CLIENTID=111`, `/root/heartbeat.sh`, cron activo, POST Tailscale HTTP `200`).
+- `2026-11-25` | `[Individual]` | **Acción:** Prueba piloto `--mode=cycle` (`remove: true` -> `2s` -> `set-stream` vía `astrasetchannel02`) de canales `1000071` (ESPN HD) y `1000073` (ESPN 3 HD) con `xWorker/src/restart_streaming_channels.ts`. | **Resultado:** OK — HTTP `200->200` (`{"set-stream": "ok"}`) en `http://192.168.2.5:8010/control/` para ambos canales.
